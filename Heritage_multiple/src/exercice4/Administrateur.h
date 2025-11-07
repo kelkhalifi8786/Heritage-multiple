@@ -1,7 +1,7 @@
 #ifndef ADMINISTRATEUR_H
 #define ADMINISTRATEUR_H
 #include "Utilisateur.h"
-
+// test
 class Administrateur : virtual public Utilisateur {
 protected:
     string droits;

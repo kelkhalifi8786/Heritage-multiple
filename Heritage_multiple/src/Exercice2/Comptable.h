@@ -2,7 +2,7 @@
 #define COMPTABLE_H
 #include <iostream>
 using namespace std;
-
+// test
 class Comptable {
 protected:
     double salaireCompta;

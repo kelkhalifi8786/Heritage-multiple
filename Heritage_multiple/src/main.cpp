@@ -24,7 +24,7 @@ int main() {
             EnseignantChercheur e("Dupont", "Marie", "Intelligence Artificielle");
             e.afficher();
             break;
-        }
+        }// test
         case 2: {
             EmployePolyvalent emp(5000, 6500);
             emp.afficherTousSalaires();
